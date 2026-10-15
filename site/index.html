@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nabeel Ahmad | WordPress developer and motion designer</title>
-  <meta name="description" content="Nabeel Ahmad builds fast, SEO-friendly WordPress websites for businesses and creates Lumaform, seamless 4K motion loops made in code.">
+  <title>Nabeel Ahmad | WordPress developer and video creator</title>
+  <meta name="description" content="Nabeel Ahmad builds fast, SEO-friendly WordPress websites for businesses and creates seamless 4K video loops in code with Lumaform.">
   <meta name="theme-color" content="#fbfbfa">
   <script>document.documentElement.className += " js";</script>
   <link rel="canonical" href="https://mrnabeel.netlify.app/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nabeel Ahmad">
-  <meta property="og:title" content="Nabeel Ahmad | WordPress developer and motion designer">
-  <meta property="og:description" content="Nabeel Ahmad builds fast, SEO-friendly WordPress websites for businesses and creates Lumaform, seamless 4K motion loops made in code.">
+  <meta property="og:title" content="Nabeel Ahmad | WordPress developer and video creator">
+  <meta property="og:description" content="Nabeel Ahmad builds fast, SEO-friendly WordPress websites for businesses and creates seamless 4K video loops in code with Lumaform.">
   <meta property="og:url" content="https://mrnabeel.netlify.app/">
   <meta property="og:image" content="https://mrnabeel.netlify.app/media/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -20,6 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="preload" as="image" href="/media/al-02.jpg">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -27,7 +28,12 @@
   "name": "Nabeel Ahmad",
   "url": "https://mrnabeel.netlify.app/",
   "email": "mailto:mrnabeelmayo@gmail.com",
-  "jobTitle": "WordPress developer and motion designer",
+  "jobTitle": "WordPress developer and video creator",
+  "knowsAbout": [
+    "WordPress Development",
+    "Video Creation",
+    "SEO"
+  ],
   "address": {
     "@type": "PostalAddress",
     "addressCountry": "PK"
@@ -53,9 +59,8 @@
       </a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="nav" id="site-nav" aria-label="Main">
-        <a href="/websites/">Websites</a>
-        <a href="/lumaform/">Lumaform</a>
-        <a href="/services/">Services</a>
+        <a href="/wordpress/">WordPress</a>
+        <a href="/videos/">Videos</a>
         <a href="/about/">About</a>
         <a href="/contact/" class="nav-cta">Contact</a>
       </nav>
@@ -63,19 +68,27 @@
   </header>
 
   <main id="main">
-    <section class="hero wrap">
-      <p class="eyebrow">WordPress developer and motion designer</p>
-      <h1>I build fast WordPress websites and code seamless <span class="grad-text">4K motion</span>.</h1>
-      <p class="lead">I'm Nabeel Ahmad. I make SEO-friendly WordPress websites for businesses, and I run Lumaform, my own library of seamless 4K loops built in React and Remotion.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="/websites/">See my websites</a>
-        <a class="btn" href="/contact/">Start a project</a>
+    <section class="vhero dark">
+      <video class="vhero-bg" muted loop playsinline preload="none" poster="/media/al-02.jpg" data-src="/media/al-02.mp4" aria-hidden="true"></video>
+      <div class="vhero-scrim" aria-hidden="true"></div>
+      <div class="wrap vhero-inner">
+        <p class="eyebrow">WordPress developer and video creator</p>
+        <h1>I build fast WordPress websites and create seamless <span class="grad-text">4K videos</span>.</h1>
+        <p class="lead">I'm Nabeel Ahmad from Pakistan. I make SEO-friendly websites for businesses, and I create 4K video loops in code for my studio, Lumaform.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/contact/">Start a project</a>
+          <a class="btn" href="/videos/">See my videos</a>
+        </div>
       </div>
+      <a class="vhero-note" href="/videos/">This background is one of my 4K loops</a>
     </section>
 
-    <section class="wrap section" aria-label="What I do">
+    <section class="wrap section">
+      <div class="section-head reveal">
+        <h2>My top skills</h2>
+      </div>
       <div class="grid-2">
-        <a class="card feature" href="/websites/">
+        <a class="card feature reveal" style="--d:0" href="/wordpress/">
           <div class="visual web" aria-hidden="true">
             <div class="browser">
               <div class="bar"><i></i><i></i><i></i></div>
@@ -83,94 +96,81 @@
             </div>
           </div>
           <div class="body">
-            <span class="tag">Websites</span>
-            <h3>WordPress websites that load fast</h3>
-            <p>Design, build and SEO for business websites, with Elementor, Divi, Kadence, ACF and WooCommerce.</p>
-            <span class="more">See the websites &rarr;</span>
+            <span class="num">01</span>
+            <h3>WordPress Development</h3>
+            <p>Business websites that load fast and get found: design, build, WooCommerce and SEO.</p>
+            <span class="more">See my websites &rarr;</span>
           </div>
         </a>
-        <a class="card feature" href="/lumaform/">
+        <a class="card feature reveal" style="--d:1" href="/videos/">
           <div class="visual">
             <video muted loop playsinline preload="none" poster="/media/al-49.jpg" data-src="/media/al-49.mp4" aria-hidden="true"></video>
           </div>
           <div class="body">
-            <span class="tag">Lumaform</span>
-            <h3>Seamless 4K loops, made in code</h3>
-            <p>Backgrounds, overlays and transitions written in React and rendered with Remotion, licensed on Shutterstock and Adobe Stock.</p>
-            <span class="more">See Lumaform &rarr;</span>
+            <span class="num">02</span>
+            <h3>Video Creation</h3>
+            <p>Seamless 4K video loops made in code with React and Remotion, licensed on Shutterstock and Adobe Stock.</p>
+            <span class="more">See my videos &rarr;</span>
           </div>
         </a>
       </div>
     </section>
 
     <section class="wrap section">
-      <div class="section-head">
+      <div class="section-head reveal">
         <h2>Recent websites</h2>
-        <p>Sites I've worked on for clients in Australia, the UK and Switzerland. <a href="/websites/">See all</a></p>
+        <p>Sites for clients in Australia, the UK and Switzerland. <a href="/wordpress/">See all&nbsp;&rarr;</a></p>
       </div>
-      <div class="grid-2">
-        <a class="card site-card" href="https://annaglynn.com.au" target="_blank" rel="noopener">
+      <div class="grid-3">
+        <a class="card site-card reveal" style="--d:0" href="https://annaglynn.com.au" target="_blank" rel="noopener">
           <span class="tag">Coaching</span>
           <h3>Anna Glynn</h3>
           <p class="where">Australia</p>
           <p class="what">The site of a speaker, author and coach who helps leaders and teams sustain high performance, with her keynotes, programs and coaching.</p>
           <span class="visit">Visit annaglynn.com.au &#8599;</span>
         </a>
-        <a class="card site-card" href="https://umehealth.co.uk" target="_blank" rel="noopener">
+        <a class="card site-card reveal" style="--d:1" href="https://umehealth.co.uk" target="_blank" rel="noopener">
           <span class="tag">Healthcare</span>
           <h3>UME Health</h3>
           <p class="where">Harley Street, London</p>
           <p class="what">An outpatient and diagnostic centre offering MRI, CT, ultrasound, X-ray and specialist clinics.</p>
           <span class="visit">Visit umehealth.co.uk &#8599;</span>
         </a>
-        <a class="card site-card" href="https://lalor.universalmotors.com.au" target="_blank" rel="noopener">
+        <a class="card site-card reveal" style="--d:2" href="https://lalor.universalmotors.com.au" target="_blank" rel="noopener">
           <span class="tag">Automotive</span>
           <h3>Universal Motors Lalor</h3>
           <p class="where">Melbourne, Australia</p>
           <p class="what">Car servicing, repairs, brakes, roadworthy certificates and air conditioning for drivers in Lalor.</p>
           <span class="visit">Visit lalor.universalmotors.com.au &#8599;</span>
         </a>
-        <a class="card site-card" href="https://drive-me.ch" target="_blank" rel="noopener">
-          <span class="tag">Driving school</span>
-          <h3>Drive-Me</h3>
-          <p class="where">Wettingen, Switzerland</p>
-          <p class="what">The website of a driving school in Wettingen.</p>
-          <span class="visit">Visit drive-me.ch &#8599;</span>
-        </a>
       </div>
     </section>
 
-    <section class="wrap section">
-      <div class="section-head">
-        <h2>Services</h2>
-        <p><a href="/services/">Details and guarantees</a></p>
-      </div>
-      <div class="grid-2">
-        <div class="card">
-          <h3>Website design</h3>
-          <p class="price">$550<small></small></p>
-          <p>A responsive WordPress website for your business, with an SEO-friendly structure.</p>
+    <section class="dark band">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Latest videos</h2>
+          <p>Watermarked previews of my 4K loops. <a href="/videos/">See all&nbsp;&rarr;</a></p>
         </div>
-        <div class="card">
-          <h3>Full SEO</h3>
-          <p class="price">$300<small> / month</small></p>
-          <p>Ongoing SEO for your website, month by month.</p>
-        </div>
-        <div class="card">
-          <h3>Custom 4K background loop</h3>
-          <p class="price">$150<small></small></p>
-          <p>A seamless 4K loop in your brand colours, for your videos, screens or website.</p>
-        </div>
-        <div class="card">
-          <h3>Animated website hero</h3>
-          <p class="price">$250<small></small></p>
-          <p>A custom loop set up as the moving background of your homepage.</p>
+        <div class="clip-grid">
+          <figure class="clip reveal" style="--d:0">
+            <div class="frame"><video muted loop playsinline preload="none" poster="/media/al-44.jpg" data-src="/media/al-44.mp4" aria-hidden="true"></video></div>
+            <figcaption>Concert Stage Lights</figcaption>
+          </figure>
+          <figure class="clip reveal" style="--d:1">
+            <div class="frame"><video muted loop playsinline preload="none" poster="/media/al-22.jpg" data-src="/media/al-22.mp4" aria-hidden="true"></video></div>
+            <figcaption>Fireworks</figcaption>
+          </figure>
+          <figure class="clip reveal" style="--d:2">
+            <div class="frame"><video muted loop playsinline preload="none" poster="/media/al-41.jpg" data-src="/media/al-41.mp4" aria-hidden="true"></video></div>
+            <figcaption>Water Caustics</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
     <section class="wrap">
-      <div class="cta">
+      <div class="cta reveal">
         <div>
           <h2>Have a project in mind?</h2>
           <p>Tell me about it, and I'll reply by email.</p>
@@ -190,14 +190,14 @@
           <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#mark"/></svg>
           <span>Nabeel Ahmad</span>
         </a>
-        <p>WordPress websites and seamless 4K motion, made in Pakistan.</p>
+        <p>WordPress developer and video creator from Pakistan.</p>
       </div>
       <div>
         <h3>Pages</h3>
         <ul>
-            <li><a href="/websites/">Websites</a></li>
-            <li><a href="/lumaform/">Lumaform</a></li>
-            <li><a href="/services/">Services</a></li>
+            <li><a href="/">Home</a></li>
+            <li><a href="/wordpress/">WordPress</a></li>
+            <li><a href="/videos/">Videos</a></li>
             <li><a href="/about/">About</a></li>
             <li><a href="/contact/">Contact</a></li>
         </ul>

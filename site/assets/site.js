@@ -15,9 +15,40 @@
     });
   }
 
+  // A soft shadow under the header once the page scrolls
+  if (header) {
+    var onScroll = function () { header.classList.toggle("scrolled", window.pageYOffset > 8); };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
+
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Sections ease in as they scroll into view. Anything already on screen
+  // stays as it is, and without this script nothing is hidden.
+  var reveals = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+  if (reveals.length && !reduceMotion && "IntersectionObserver" in window) {
+    var fold = (window.innerHeight || document.documentElement.clientHeight) * 0.95;
+    reveals = reveals.filter(function (el) {
+      if (el.getBoundingClientRect().top < fold) { el.classList.remove("reveal"); return false; }
+      return true;
+    });
+    document.documentElement.classList.add("reveal-on");
+    var ro = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var el = e.target;
+        ro.unobserve(el);
+        el.classList.add("in");
+        // Drop the reveal styles once shown, so hover effects keep their own timing
+        setTimeout(function () { el.classList.remove("reveal", "in"); }, 1200);
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+    reveals.forEach(function (el) { ro.observe(el); });
+  }
+
   // Loop previews: load and play only while on screen. Visitors who ask for
   // reduced motion or data saving get hover-to-play instead.
-  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var saveData = navigator.connection && navigator.connection.saveData;
   var autoplay = !reduceMotion && !saveData;
   var videos = Array.prototype.slice.call(document.querySelectorAll("video[data-src]"));
