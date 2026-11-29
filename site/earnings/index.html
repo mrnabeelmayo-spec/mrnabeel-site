@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Earnings | Nabeel Ahmad</title>
+  <meta name="description" content="Weekly earnings from Nabeel Ahmad's 4K videos, licensed by clients around the world for their own projects.">
+  <meta name="theme-color" content="#fbfbfa">
+  <script>document.documentElement.className += " js";</script>
+  <link rel="canonical" href="https://mrnabeel.netlify.app/earnings/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nabeel Ahmad">
+  <meta property="og:title" content="Earnings | Nabeel Ahmad">
+  <meta property="og:description" content="Weekly earnings from Nabeel Ahmad's 4K videos, licensed by clients around the world for their own projects.">
+  <meta property="og:url" content="https://mrnabeel.netlify.app/earnings/">
+  <meta property="og:image" content="https://mrnabeel.netlify.app/media/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="/" aria-label="Nabeel Ahmad, home">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#mark"/></svg>
+        <span>Nabeel Ahmad</span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="/wordpress/">WordPress</a>
+        <a href="/videos/">Videos</a>
+        <a href="/earnings/" aria-current="page">Earnings</a>
+        <a href="/about/">About</a>
+        <a href="/contact/" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero glow">
+      <div class="wrap">
+        <p class="eyebrow">Earnings</p>
+        <h1>What my videos earn, week by week</h1>
+        <p class="lead">Clients around the world license my 4K videos for their own projects every week. This page tracks what that work earns and is updated weekly.</p>
+      </div>
+    </section>
+
+    <section class="wrap section earn" id="earnings" aria-busy="true">
+      <div class="kpis" id="earn-kpis" aria-live="polite"></div>
+
+      <div class="card chart-card">
+        <div class="chart-head">
+          <h2>Weekly earnings</h2>
+          <p id="earn-range">US dollars, Monday to Sunday</p>
+        </div>
+        <div class="chart" id="earn-chart">
+          <noscript><p>Turn on JavaScript to see the chart, or open the <a href="/earnings/data.json">weekly numbers</a>.</p></noscript>
+        </div>
+        <div class="chart-tip" id="earn-tip" hidden></div>
+        <details class="chart-table">
+          <summary>Show the numbers as a table</summary>
+          <div class="table-wrap"><table id="earn-table"></table></div>
+        </details>
+        <p class="chart-note" id="earn-updated"></p>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="cta reveal">
+        <div>
+          <h2>Want a video made for your brand?</h2>
+          <p>Every clip is written in code and rendered in 4K, never filmed and never made with AI.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="/contact/">Contact me</a>
+          <a class="btn" href="/videos/">See my videos</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="brand" href="/">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#mark"/></svg>
+          <span>Nabeel Ahmad</span>
+        </a>
+        <p>WordPress developer and video creator from Pakistan.</p>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/wordpress/">WordPress</a></li>
+            <li><a href="/videos/">Videos</a></li>
+            <li><a href="/earnings/">Earnings</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Elsewhere</h3>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/mr-nabeel-ahmad" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.youtube.com/channel/UCgudNROaTG45TNA_-L6YKJg" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://lumaform-studio.netlify.app" target="_blank" rel="noopener">Lumaform</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>&copy; <span id="year">2026</span> Nabeel Ahmad</span>
+      <a href="mailto:mrnabeelmayo@gmail.com">mrnabeelmayo@gmail.com</a>
+    </div>
+  </footer>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="mark-grad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#fb923c"/>
+      </linearGradient>
+      <symbol id="mark" viewBox="0 0 32 32">
+        <rect x="1" y="1" width="30" height="30" rx="9" fill="#121216"/>
+        <path d="M10.5 22V10l11 12V10" fill="none" stroke="url(#mark-grad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+  <script src="/assets/site.js" defer></script>
+  <script src="/earnings/earnings.js" defer></script>
+</body>
+</html>

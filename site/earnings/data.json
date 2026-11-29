@@ -1,0 +1,13 @@
+{
+  "note": "Weekly earnings in US dollars. One row per week, Monday to Sunday: week is that Monday's date. To update, add the new week at the end and set updated to the day of the new numbers.",
+  "updated": "2026-11-29",
+  "weeks": [
+    { "week": "2026-10-12", "earnings": 0, "licenses": 0 },
+    { "week": "2026-10-19", "earnings": 0, "licenses": 0 },
+    { "week": "2026-10-26", "earnings": 8.05, "licenses": 2 },
+    { "week": "2026-11-02", "earnings": 1.19, "licenses": 1 },
+    { "week": "2026-11-09", "earnings": 18.19, "licenses": 4 },
+    { "week": "2026-11-16", "earnings": 37.10, "licenses": 4 },
+    { "week": "2026-11-23", "earnings": 70.25, "licenses": 10 }
+  ]
+}
