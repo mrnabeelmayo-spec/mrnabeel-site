@@ -56,6 +56,10 @@ p { margin: 0 0 1em; }
 .nav a.nav-cta { color: #fff; background: var(--ink); margin-left: 6px; }
 .nav a.nav-cta:hover, .nav a.nav-cta[aria-current="page"] { background: #2a2a33; color: #fff; }
 .menu-btn { display: none; }
+.brand { margin-right: auto; }
+.header-cv { order: 2; flex: none; text-decoration: none; color: #fff; background: var(--ink); font-size: 15px; font-weight: 500; padding: 8px 16px; border-radius: 999px; white-space: nowrap; transition: background .2s; }
+.header-cv:hover { background: #2a2a33; }
+.nav { order: 1; }
 
 /* Buttons */
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
@@ -100,6 +104,10 @@ a.card:hover {
 .card .more { color: var(--accent); font-weight: 500; font-size: 15px; }
 .tag { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); background: var(--surface-2); border-radius: 999px; padding: 4px 10px; margin-bottom: 12px; }
 .skill .pills { margin-top: 14px; }
+.grid-lead { grid-template-columns: 1.55fr 1fr; }
+.grid-lead > :first-child h3 { font-size: 1.45rem; }
+.service h3 { margin-bottom: 6px; }
+.checks.checks-2 { grid-template-columns: repeat(2, 1fr); }
 
 /* Skill cards on the home page */
 .feature { display: grid; gap: 0; padding: 0; overflow: hidden; }
@@ -126,6 +134,9 @@ a.card:hover {
 .site-card .where { color: var(--muted); font-size: 14px; margin: 0; }
 .site-card .what { color: var(--text); margin: 6px 0 12px; }
 .site-card .visit { margin-top: auto; font-weight: 500; font-size: 15px; color: var(--accent); }
+.site-card .did { margin: auto 0 12px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink); }
+.site-card .did span { color: var(--muted); }
+.site-card .did + .visit { margin-top: 0; }
 
 /* Prices, guarantees and tools */
 .price { font: 600 1.6rem/1.2 var(--head); color: var(--ink); margin: 6px 0 10px; }
@@ -168,6 +179,9 @@ a.card:hover {
 .vhero-scrim { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(5, 5, 10, .9) 0%, rgba(5, 5, 10, .64) 52%, rgba(5, 5, 10, .18) 100%), linear-gradient(0deg, rgba(5, 5, 10, .75) 0%, rgba(5, 5, 10, 0) 45%); }
 .vhero h1 { max-width: 16ch; font-size: clamp(2.3rem, 5.6vw, 4rem); }
 .vhero .lead { color: #c4c4d2; }
+.vhero .avail { display: inline-flex; align-items: center; gap: 10px; margin: 18px 0 0; font-size: 14px; font-weight: 500; color: #dcdce6; }
+.vhero .avail::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 0 4px rgba(74, 222, 128, .18); }
+.vhero .avail span { color: #6b6b7b; }
 .vhero-note { position: absolute; left: max(16px, calc((100% - 1160px) / 2)); bottom: 20px; font-size: 13px; color: #dcdce6; text-decoration: none; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .16); padding: 7px 12px; border-radius: 999px; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .dark a.vhero-note { color: #dcdce6; }
 .vhero-note:hover { background: rgba(255, 255, 255, .14); }
@@ -197,6 +211,15 @@ a.card:hover {
 .timeline .when { font-size: 14px; font-weight: 600; color: var(--accent); }
 .timeline h3 { margin: 2px 0 4px; }
 .timeline p { color: var(--muted); margin: 0; }
+.timeline.dated li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 20px; }
+.timeline.dated h3 { margin: 0 0 2px; }
+.timeline.dated .when { flex: none; text-align: right; }
+h2.after-list { margin-top: 36px; }
+
+/* Hire me page */
+.hours p { color: var(--text); }
+.hours ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.hire-actions { margin-top: 24px; }
 
 /* Split layouts */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
@@ -304,6 +327,7 @@ a.card:hover {
 
 @media (max-width: 900px) {
   .grid-3, .clip-grid, .checks { grid-template-columns: repeat(2, 1fr); }
+  .grid-lead { grid-template-columns: 1fr; }
   .band-grid, .split { grid-template-columns: 1fr; gap: 28px; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-grid > :first-child { grid-column: 1 / -1; }
@@ -319,7 +343,12 @@ a.card:hover {
   .js .site-header.open .nav { display: flex; flex-direction: column; align-items: stretch; gap: 2px; padding: 6px 0 8px; }
   .js .site-header.open .nav a { padding: 12px 14px; font-size: 16px; border-radius: 12px; }
   .js .site-header.open .nav a.nav-cta { margin: 6px 0 0; text-align: center; }
+  .header-cv { order: 1; font-size: 14px; padding: 0 13px; line-height: 40px; margin-right: 8px; }
+  .menu-btn { order: 2; }
+  .nav { order: 3; }
   .grid-2, .grid-3, .clip-grid, .checks { grid-template-columns: 1fr; }
+  .timeline.dated li { gap: 12px; }
+  .checks.checks-2 { grid-template-columns: 1fr; }
   .stats { grid-template-columns: 1fr; }
   .kpis { grid-template-columns: 1fr 1fr; gap: 12px; }
   .kpi { padding: 16px; }
@@ -330,6 +359,10 @@ a.card:hover {
   .page-hero { padding-top: 56px; }
   .section { padding-top: 52px; }
   .cta { padding: 28px 22px; }
+}
+@media (max-width: 400px) {
+  /* Narrow phones: the header button reads "CV" so the logo, button and menu fit on one line */
+  .cv-dl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
