@@ -140,6 +140,7 @@ a.card:hover {
 
 /* Prices, guarantees and tools */
 .price { font: 600 1.6rem/1.2 var(--head); color: var(--ink); margin: 6px 0 10px; }
+#prices .price { color: var(--ink); }
 .price small { font: 500 15px var(--body); color: var(--muted); }
 .checks { list-style: none; margin: 0; padding: 0; display: grid; align-items: start; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .checks li { position: relative; padding: 14px 16px 14px 46px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
@@ -223,6 +224,10 @@ h2.after-list { margin-top: 36px; }
 
 /* Split layouts */
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+
+/* AI agents page: the demo chatbot fills this box */
+.checks.checks-1 { grid-template-columns: 1fr; margin-top: 20px; }
+.chat-demo { width: 100%; height: 600px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
 
 /* Contact form */
 .form { display: grid; gap: 14px; }
