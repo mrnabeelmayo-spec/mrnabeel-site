@@ -337,6 +337,12 @@ h2.after-list { margin-top: 36px; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-grid > :first-child { grid-column: 1 / -1; }
 }
+@media (min-width: 721px) and (max-width: 860px) {
+  /* Small tablets: tighten the menu so all six links and the CV button fit on one line */
+  .nav { gap: 0; }
+  .nav a { padding: 8px 9px; font-size: 14px; }
+  .cv-dl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
 @media (max-width: 720px) {
   .header-row { flex-wrap: wrap; gap: 0; padding: 10px 0; }
   .nav { width: 100%; flex-wrap: wrap; margin-top: 6px; }
